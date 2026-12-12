@@ -28,4 +28,4 @@ The responsive breakpoints are 42rem and 64rem. The history comparison table scr
 
 ## Validation and publication
 
-The accompanying Milestone 3 report summarizes the implementation and distinguishes completed code checks from viewport or phone evidence that still needs capture. The current updates have not been published or verified on GitHub Pages. After publication, update the class tracking URL if the address changes.
+The accompanying Milestone 3 report summarizes the implementation and distinguishes completed code checks from viewport or phone evidence that still needs capture. This site is published from the `main` branch on GitHub Pages at https://chrisross4980-sudo.github.io/it3203-web-dev/. The homepage loaded successfully in Safari; exact viewport screenshots and physical smartphone evidence still need capture. Update the class tracking URL if the address changes.
